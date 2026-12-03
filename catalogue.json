@@ -1,0 +1,218 @@
+[
+  {
+    "id": 1,
+    "title": "Godzilla vs Kong",
+    "genre": "Action",
+    "year": "2021",
+    "description": "A clash of legendary Titans threatens the balance of the world.",
+    "image": "godzilla.jpg",
+    "trailer": "https://youtu.be/sgnRFpzOKa4"
+  },
+  {
+    "id": 2,
+    "title": "Spider-Man",
+    "genre": "Action",
+    "year": "2021",
+    "description": "A young hero faces danger while learning what responsibility means.",
+    "image": "spiderman.jpg",
+    "trailer": "https://youtu.be/62bIsvRcPv0"
+  },
+  {
+    "id": 3,
+    "title": "John Wick",
+    "genre": "Action",
+    "year": "2014",
+    "description": "A retired assassin is pulled back into a dangerous world.",
+    "image": "john wick.webp",
+    "trailer": "https://youtu.be/qEVUtrk8_B4"
+  },
+  {
+    "id": 4,
+    "title": "Uncharted",
+    "genre": "Adventure",
+    "year": "2022",
+    "description": "A treasure hunter follows clues on an action-packed adventure.",
+    "image": "uncharted!.jpg",
+    "trailer": "https://youtu.be/eHp3MbsCbMg"
+  },
+  {
+    "id": 5,
+    "title": "Doomsday",
+    "genre": "Action",
+    "year": "2008",
+    "description": "A team enters a quarantined region to find a cure.",
+    "image": "doomsday.jpg",
+    "trailer": "https://youtu.be/Wb8Tq_HD4E8"
+  },
+  {
+    "id": 6,
+    "title": "Superwoman",
+    "genre": "Action",
+    "year": "2024",
+    "description": "A determined heroine discovers the strength to protect others.",
+    "image": "superwoman.jpg",
+    "trailer": "https://youtu.be/s1-pfiVMKAs"
+  },
+  {
+    "id": 7,
+    "title": "Man vs Bee",
+    "genre": "Comedy",
+    "year": "2022",
+    "description": "A house sitter finds himself in a ridiculous battle with a bee.",
+    "image": "Man Vs Bee.jpg",
+    "trailer": "https://youtu.be/YQ1vN_91KO0"
+  },
+  {
+    "id": 8,
+    "title": "Big Momma's House 3",
+    "genre": "Comedy",
+    "year": "2011",
+    "description": "An undercover assignment turns into a hilarious adventure.",
+    "image": "BigMomma.jpg",
+    "trailer": "https://youtu.be/0bnDBexQ-Yw"
+  },
+  {
+    "id": 9,
+    "title": "White Chicks",
+    "genre": "Comedy",
+    "year": "2004",
+    "description": "Two agents take on an unusual undercover assignment.",
+    "image": "Whitechicks.jpg",
+    "trailer": "https://youtu.be/aeVkbNka9HM"
+  },
+  {
+    "id": 10,
+    "title": "The Little Man",
+    "genre": "Comedy",
+    "year": "2006",
+    "description": "A small crook causes big trouble in a comedy of errors.",
+    "image": "little.jpg",
+    "trailer": "https://youtu.be/n6ir-qPI2PU"
+  },
+  {
+    "id": 11,
+    "title": "One Piece",
+    "genre": "Anime",
+    "year": "1999",
+    "description": "A crew of pirates sets sail in search of the ultimate treasure.",
+    "image": "Monkey D.jpg",
+    "trailer": "https://youtu.be/3Gmo0EXHyKg"
+  },
+  {
+    "id": 12,
+    "title": "Jujutsu Kaisen",
+    "genre": "Anime",
+    "year": "2020",
+    "description": "A student enters a world of curses and supernatural battles.",
+    "image": "Jujutsu kaisen.jpg",
+    "trailer": "https://youtu.be/pkKu9hLT-t8"
+  },
+  {
+    "id": 13,
+    "title": "Sakamoto Days",
+    "genre": "Anime",
+    "year": "2025",
+    "description": "A former legendary hitman tries to live a peaceful family life.",
+    "image": "Sakamoto Days.jpg",
+    "trailer": "https://youtu.be/EwWkyHaSmkE"
+  },
+  {
+    "id": 14,
+    "title": "Solo Leveling",
+    "genre": "Anime",
+    "year": "2024",
+    "description": "The weakest hunter gains a mysterious power to level up.",
+    "image": "solo leveling.jpg",
+    "trailer": "https://youtu.be/LrNvF8gcJPM"
+  },
+  {
+    "id": 15,
+    "title": "365 Days",
+    "genre": "Romance",
+    "year": "2020",
+    "description": "A complicated romance unfolds during an unexpected encounter.",
+    "image": "365 DNI Movie.jpg",
+    "trailer": "https://youtu.be/GBC6t4PFYt4"
+  },
+  {
+    "id": 16,
+    "title": "The Voyeurs",
+    "genre": "Thriller",
+    "year": "2021",
+    "description": "A couple becomes fascinated by the lives of their neighbours.",
+    "image": "The Voyeurs.jpg",
+    "trailer": "https://youtu.be/WPYZb3n6-YM"
+  },
+  {
+    "id": 17,
+    "title": "After",
+    "genre": "Romance",
+    "year": "2019",
+    "description": "A college student experiences a life-changing relationship.",
+    "image": "After.jpg",
+    "trailer": "https://youtu.be/kU_uZ93zlrk"
+  },
+  {
+    "id": 18,
+    "title": "Me Before You",
+    "genre": "Romance",
+    "year": "2016",
+    "description": "An unlikely friendship changes two lives.",
+    "image": "Me before you.jpg",
+    "trailer": "https://youtu.be/T0MmkG_nG1U"
+  },
+  {
+    "id": 19,
+    "title": "Hanna",
+    "genre": "Series",
+    "year": "2019",
+    "description": "A young woman with extraordinary skills searches for her place in the world.",
+    "image": "hanna.jpg",
+    "trailer": "https://youtu.be/hnUk3A0jzjM"
+  },
+  {
+    "id": 20,
+    "title": "Wednesday",
+    "genre": "Series",
+    "year": "2022",
+    "description": "A clever student investigates strange mysteries at her academy.",
+    "image": "Wednesday.jpg",
+    "trailer": "https://youtu.be/11OEJh827cY"
+  },
+  {
+    "id": 21,
+    "title": "Squid Game",
+    "genre": "Series",
+    "year": "2021",
+    "description": "Contestants enter a high-stakes competition with life-changing consequences.",
+    "image": "Squidgames.jpg",
+    "trailer": "https://youtu.be/3d6MypL1LKg"
+  },
+  {
+    "id": 22,
+    "title": "Stranger Things",
+    "genre": "Series",
+    "year": "2016",
+    "description": "Friends uncover supernatural secrets in their small town.",
+    "image": "stranger things.jpg",
+    "trailer": "https://youtu.be/tTZ9QOR4Q7Y"
+  },
+  {
+    "id": 23,
+    "title": "The Umbrella Academy",
+    "genre": "Series",
+    "year": "2019",
+    "description": "Estranged siblings reunite to solve a family mystery.",
+    "image": "the umbrella.jpg",
+    "trailer": "https://youtu.be/JAjiP2YanQ4"
+  },
+  {
+    "id": 24,
+    "title": "The Last of Us",
+    "genre": "Series",
+    "year": "2023",
+    "description": "Two survivors travel through a dangerous post-apocalyptic world.",
+    "image": "the last of us.jpg",
+    "trailer": "https://youtu.be/SyVSQRxGytU"
+  }
+]

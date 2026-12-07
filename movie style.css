@@ -170,7 +170,7 @@ main {
     cursor: pointer;
     border-radius: 5px;
 }
-.site-footer{
+footer{
     text-align: center;
 }
 @media(max-width: 1000px) {

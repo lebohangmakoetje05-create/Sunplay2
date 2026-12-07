@@ -60,14 +60,13 @@ a{
     border-radius: 0 20px 20px 0;
     cursor: pointer;
 }
-
 .profile {
     background: red;
     padding: 10px;
     border-radius: 20px;
 }
 
-/* SIDEBAR */
+
 .sidebar {
     position: fixed;
     top: 65px;
@@ -90,7 +89,7 @@ a{
     background: ;
 }
 
-/* MAIN CONTENT */
+
 main {
     margin-left: 210px;
     padding: 20px;
@@ -119,7 +118,7 @@ main {
     color: black;
 }
 
-/* VIDEO GRID */
+
 .video-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -149,7 +148,7 @@ main {
     margin-bottom: 5px;
 }
 
-/* VIDEO PLAYER */
+
 .player-section {
     display: none;
     margin-bottom: 30px;
@@ -171,8 +170,9 @@ main {
     cursor: pointer;
     border-radius: 5px;
 }
-
-/* RESPONSIVE */
+footer{
+    text-align:center;
+}
 @media(max-width: 1000px) {
     .video-grid {
         grid-template-columns: repeat(2, 1fr);

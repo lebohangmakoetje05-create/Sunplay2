@@ -170,8 +170,8 @@ main {
     cursor: pointer;
     border-radius: 5px;
 }
-footer{
-    text-align:center;
+.site-footer{
+    text-align: center;
 }
 @media(max-width: 1000px) {
     .video-grid {
